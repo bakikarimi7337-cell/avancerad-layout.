@@ -1,0 +1,155 @@
+body {
+    font-family: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+    font-weight: normal;
+    background-color: #CFCFCF;
+    color: hsl(222, 6%, 32%);
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+.container {
+    background-color: #4D5057;
+    margin: 0 auto;
+    width: 90vw;
+    max-width: 1200px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+header {
+    background-color: #4DA167;
+    color: #CFCFCF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+
+}
+
+footer a {
+    background-color: #4DA167;
+    color: #CFCFCF;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+
+header nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #4DA167;
+    background-color: #d0e0ed;
+    border-radius: 20px;
+    padding: 6px 14px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    color: #d0e0ed;
+    background-color: #4DA167;
+}
+
+/*----------------------------------------Articles--------------------------------*/
+article {
+    background-color: #CFCFCF;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 85%;
+    text-align: left;
+
+}
+
+article img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/*Responsive Layout*/
+@media (min-width: 600px) {
+    header nav {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    main {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+        margin: 20px 40px;
+    }
+
+    article {
+        width: 45%;
+    }
+}
+
+/*Small Visual Touch */
+h1 {
+    color: #CFCFCF;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #4DA167;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+
+
+/*-------------------------------------------------for form--------------------------------------*/
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0 auto;
+    background-color: #eef3f8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.send-button-container {
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    padding-bottom: 9px;
+}
+
+@media (min-width: 600px) {
+    form {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .send-button-container {
+        grid-column: span 2;
+    }
+}
